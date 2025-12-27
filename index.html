@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personalized Greeting</title>
+  <link rel="stylesheet" href="t6.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome!</h1>
+    <p>Enter your details below:</p>
+
+    <!-- Input Form -->
+    <form id="greetingForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="text" id="mood" placeholder="Your Mood (happy, tired...)" required>
+      <button type="submit">Get Greeting</button>
+    </form>
+
+    <!-- Dynamic Message -->
+    <div id="message" class="hidden"></div>
+  </div>
+
+  <script src="t6.js"></script>
+</body>
+</html>
